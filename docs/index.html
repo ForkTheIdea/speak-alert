@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<link rel="icon" href="data:,">
+<title>I asked Skydive to talk back. · Fork the Idea</title>
+<meta name="description" content="A little Mac shortcut, the part I haven't figured out, and a sentence you can listen to.">
+<style>
+*{box-sizing:border-box}
+:root{--page:#fbfaf6;--ink:#292925;--pencil:#61615b;--pen:#254ba0;--rule:#d3d1c6;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body{margin:0;background:var(--page);color:var(--ink);font:20px/1.55 Georgia,"Iowan Old Style",serif}
+main{width:min(670px,100% - 44px);margin:auto;padding:38px 0 68px}
+header,footer,.tools,.player,.caption,.signature{display:flex;align-items:center;gap:14px}
+header,footer,.caption{justify-content:space-between}
+header{padding-bottom:17px;border-bottom:1px solid var(--rule)}
+.signature{gap:8px;letter-spacing:-.035em;font-size:23px;font-style:italic}
+.signature svg{width:23px;height:31px;color:var(--pen);transform:rotate(-11deg)}
+header a,footer a,button,small,.caption{font:15px/1.4 var(--sans);letter-spacing:0}
+a,button{color:var(--pen);text-decoration-thickness:1px;text-underline-offset:4px}
+header a{font-size:14px;text-decoration:none}
+h1{font:normal clamp(37px,6.7vw,54px)/1.1 Georgia,serif;letter-spacing:-.05em;text-wrap:balance;margin:44px 0 30px}
+h1 em{position:relative;white-space:nowrap}
+h1 svg{position:absolute;left:0;width:100%;bottom:-.13em;height:.22em}
+p{margin:0 0 1.03em;letter-spacing:-.009em}
+figure{margin:30px 0 24px}
+.sketch{width:100%;display:block;border:1px solid #e0ded3;border-radius:2px}
+figcaption{margin-top:10px;color:var(--pencil);font:14px/1.5 var(--sans)}
+aside{background:#eeefe8;border-radius:5px;margin:25px 0 26px;padding:20px 22px 17px}
+.caption{color:var(--pencil);font-size:14px}
+button{border:0;background:none;padding:0;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+button:not(:disabled):hover,a:hover{text-decoration:underline}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--pen);outline-offset:4px}
+.caption button{font-size:14px}
+textarea{display:block;width:100%;resize:none;overflow:auto;background:transparent;border:0;border-bottom:1px solid #bcbdaf;border-radius:0;color:var(--ink);margin:10px 0 14px;padding:5px 0 10px;min-height:45px;font:italic 24px/1.27 Georgia,serif;letter-spacing:-.02em}
+.player{flex-wrap:wrap;gap:9px 18px}
+.player button{display:inline-flex;align-items:center;min-height:40px;gap:8px;font-weight:500}
+#voice{border-radius:30px;background:var(--pen);color:white;padding:9px 17px;text-decoration:none}
+#voice:hover{background:#1a397f}
+#voice:before{content:"";border-style:solid;border-color:transparent transparent transparent currentColor;border-width:6px 0 6px 10px}
+#ping svg{width:18px;height:18px}
+#voice.playing:before,#ping.playing:before{content:"";height:10px;width:10px;border:0;background:currentColor}
+#ping.playing svg{display:none}
+#status{display:block;margin-top:12px;color:#565952;font:13px/1.45 var(--sans)}
+footer{margin-top:33px;border-top:1px solid var(--rule);padding-top:20px;flex-wrap:wrap}
+footer em{font-size:17px;color:var(--pencil)}
+@media(max-width:570px){
+body{font-size:18px;line-height:1.5}
+main{width:calc(100% - 38px);padding:23px 0 42px}
+header{padding-bottom:12px;gap:8px}.signature{font-size:19px;gap:5px}.signature svg{width:19px}
+header a{font-size:13px}
+h1{font-size:clamp(34px,8.9vw,44px);margin:30px 0 24px;line-height:1.12}
+aside{padding:15px;margin:24px 0}.player{gap:8px 13px}
+.caption,.caption button{font-size:13px;white-space:nowrap}
+textarea{font-size:21px}
+.player button{font-size:14px}
+#voice{padding:9px 13px}
+figure{margin:25px -5px 22px}figcaption{padding-left:5px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="signature"><svg viewBox="0 0 32 44" aria-hidden="true"><path d="M6 3C4 19 6 23 15 24C25 24 26 20 26 2M15.5 2L15 41M14 41l3 .4" stroke="currentColor" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.6"/></svg>Fork the Idea</div>
+<a href="https://github.com/ForkTheIdea/speak-alert">GitHub ↗</a>
+</header>
+<h1>I asked Skydive to <em>talk back.<svg viewBox="0 0 203 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8Q83 -2 199 5M42 9q57-5 113-2" stroke="#3356aa" fill="none" stroke-linecap="round" stroke-width="1.8"/></svg></em></h1>
+<p>I was trying OpenAI’s Skydive for the first time and I kept thinking, <em>why am I saying my half of this conversation out loud and reading yours?</em></p>
+<p>So I asked it to find a way to talk back. About a minute later I had a new shortcut on my Mac called Speak&nbsp;Alert.</p>
+<p>I went back to a video about GitHub projects. Say I want to know which ones run offline. A ping means I still have to pause the video and look. What I’d love to hear is this.</p>
+<aside aria-label="Try a spoken alert">
+<div class="caption"><label for="own">Edit this line</label><button id="next">Another example ↻</button></div>
+<textarea rows="1" id="own" maxlength="90" spellcheck="false" autocomplete="off" autocorrect="off" placeholder="Type a short, made-up alert">Only the third one runs offline.</textarea>
+<div class="player">
+<button id="voice"><span>Read it aloud</span></button>
+<button id="ping"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4V3q2-2 4 0v1M4 15c3-2 0-11 8-11s5 9 8 11v2H4Zm6 5q2 3 4 0"/></svg><span>Play a ping</span></button>
+</div>
+<small id="status" role="status">This example uses your device’s voice. It has no connection to Skydive.</small>
+<noscript>Enable JavaScript to hear the samples.</noscript>
+</aside>
+<p>Now I can keep watching until they get to number three.</p>
+<p>I went back and checked the task history. Setting up the shortcut took about 47 seconds. A few minutes later I was asking why it was still quiet.</p>
+<figure>
+<svg viewBox="0 0 900 488" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Speak Alert on macOS. Ask for Input opens a blank text box. Speak Text reads what goes in the box. Getting the reply into it is still the open question." class="sketch">
+<defs>
+ <pattern id="paper" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" fill="none" stroke="#b6cbd8" stroke-opacity=".67" stroke-width="1.1"/></pattern>
+ <style>
+ .sketch .ink,.sketch .pen{fill:none;stroke-linejoin:round;stroke-linecap:round;stroke-width:2.7;stroke:#2e332d}
+ .sketch .pen{stroke:#254eab;stroke-width:2.55}
+ .sketch .pencil{fill:#292e30;font:32px "Bradley Hand","Segoe Print","Comic Sans MS",cursive}
+ .sketch .blue{fill:#204aa7;font:30px "Bradley Hand","Segoe Print","Comic Sans MS",cursive}
+ </style>
+</defs>
+<path fill="#fcfbf5" d="M0 0h900v488H0z"/>
+<path fill="url(#paper)" d="M0 0h900v488H0z"/>
+<path stroke="#d5a5a166" stroke-width="1.5" d="M49 0v488"/>
+<g transform="rotate(-2 90 65)">
+<text x="84" y="70" class="pencil" style="font-size:43px">Speak Alert</text>
+<path class="ink" d="M85 80q132-5 236 1m-219 3q78-4 174-2" style="stroke-width:1.65"/>
+</g>
+<text class="pencil" x="82" y="166">1. Ask for Input</text>
+<text class="pencil" x="82" y="371">2. Speak Text</text>
+<g class="ink">
+<path d="M333 157Q364 154 391 158m-13-10 16 10-17 9"/>
+<path d="M420 123q113-5 367-3 13-1 13 12l1 53q0 11-14 11-231-3-367 0-10 0-9-10l-2-51q1-13 11-12Z"/>
+<path d="M438 141l1 34m-6-35h11m-10 36h11M334 360q31-1 59 2m-17-9 18 9-18 9"/>
+<path d="M522 209q-1 71 0 104m-10-14 10 17 11-18"/>
+<path d="M470 345l22 1 26-21 2 73-28-22h-21Z M492 346v29M530 346q14 12 0 27m14-40q24 25 1 55m12-66q35 37 1 76"/>
+</g>
+<g transform="rotate(-4 631 280)">
+<path d="M688 252Q680 216 621 177m17 3-19-5 7 16" class="pen"/>
+<text class="blue" x="583" y="286">How do I get the</text>
+<text class="blue" x="597" y="322">reply in here?</text>
+<path class="pen" d="M733 330q45-4 58-3" style="stroke-width:1.6"/>
+</g>
+</svg>
+<figcaption>The entire shortcut. My Mac will say whatever goes in that box.</figcaption>
+</figure>
+<p>I haven’t worked out how to get Skydive to put its answer in there every time. The example above lets you fill in the box yourself.</p>
+<p>I figure it’s only a matter of time before OpenAI adds spoken replies. I just wanted one that afternoon.</p>
+<p>What still gets me is that I was barely into the trial and I could ask the software itself to help me change how I used it. I asked for a voice. Apple Shortcuts was Skydive’s idea.</p>
+<footer><a href="https://github.com/ForkTheIdea/speak-alert#try-it-on-your-mac">How to make it on a Mac ↗</a><em>From my mind to yours.</em></footer>
+</main>
+<script>
+const $ = selector => document.querySelector(selector);
+const own = $('#own'), ping = $('#ping'), voice = $('#voice'), info = $('#status');
+const samples = [own.defaultValue, 'The deadline moved from Friday to Wednesday.', 'Your flight now leaves from gate twelve.', 'All the tests passed except the checkout test.'];
+const synth = window.speechSynthesis;
+const normal = info.textContent;
+const fallback = 'I couldn’t find a local English voice. You can still try the Mac command in the guide.';
+const audioError = 'Audio didn’t play. You can try again or use the Mac command in the guide.';
+let choice = 0, active, run = 0, timeout, tone, context, utterance;
+function fit() {
+  own.style.height = 'auto';
+  own.style.height = (own.scrollHeight + 2) + 'px';
+  voice.disabled = !own.value.trim();
+}
+function localVoice() {
+  const available = synth?.getVoices().filter(v => v.localService && /^en([-_]|$)/i.test(v.lang)) || [];
+  for (const name of ['Samantha', 'Ava', 'Karen', 'Moira', 'Tessa']) {
+    const match = available.find(v => v.name === name || v.name?.startsWith(name + ' ('));
+    if (match) return match;
+  }
+  return available.find(v => v.default) || available[0];
+}
+function waitForVoice() {
+  return new Promise(resolve => {
+    const done = () => {
+      clearTimeout(timer);
+      synth.removeEventListener?.('voiceschanged', check);
+      resolve(localVoice());
+    };
+    const check = () => { if (localVoice()) done(); };
+    const timer = setTimeout(done, 1800);
+    synth.addEventListener?.('voiceschanged', check);
+    check();
+  });
+}
+function stop(message = normal) {
+  run++;
+  clearTimeout(timeout);
+  if (tone) { tone.stop(); tone = null; }
+  if (utterance) { utterance = null; synth.cancel(); }
+  active = null;
+  ping.classList.remove('playing');
+  voice.classList.remove('playing');
+  ping.querySelector('span').textContent = 'Play a ping';
+  voice.querySelector('span').textContent = 'Read it aloud';
+  info.textContent = message;
+  fit();
+}
+
+$('#next').addEventListener('click', () => {
+  choice = (choice + 1) % samples.length;
+  own.value = samples[choice];
+  stop();
+});
+own.addEventListener('input', () => stop());
+own.addEventListener('keydown', event => {
+  if (event.key === 'Enter' && !event.isComposing) {
+    event.preventDefault();
+    voice.click();
+  }
+});
+function start(button) {
+  stop();
+  active = button;
+  button.classList.add('playing');
+  button.querySelector('span').textContent = 'Stop';
+  return run;
+}
+ping.addEventListener('click', async () => {
+  if (active === ping) { stop(); return; }
+  const id = start(ping);
+  const fail = () => { if (id === run) stop(audioError); };
+  try {
+    context ??= new (window.AudioContext || window.webkitAudioContext)();
+    timeout = setTimeout(fail, 3200);
+    await context.resume();
+    if (id !== run) return;
+    const gain = context.createGain();
+    const t = context.currentTime;
+    tone = context.createOscillator();
+    tone.frequency.setValueAtTime(784,t);
+    tone.frequency.setValueAtTime(1046.5,t+.12);
+    gain.gain.setValueAtTime(0,t);
+    gain.gain.linearRampToValueAtTime(.105,t+.014);
+    gain.gain.exponentialRampToValueAtTime(.0001,t+.78);
+    tone.connect(gain).connect(context.destination);
+    tone.onended = () => {
+      if (id !== run) return;
+      tone = null;
+      stop();
+    };
+    tone.start(t);
+    tone.stop(t+.8);
+    info.textContent = 'Playing the notification…';
+  } catch { fail(); }
+});
+voice.addEventListener('click', async () => {
+  if (active === voice) { stop(); return; }
+  const text = own.value.trim();
+  if (!text) return;
+  const id = start(voice);
+  const finish = message => { if (id === run) stop(message); };
+  try {
+    let local = localVoice();
+    if (synth && !local) {
+      info.textContent = 'Checking for a local English voice…';
+      local = await waitForVoice();
+      if (id !== run) return;
+    }
+    if (!local) { finish(fallback); return; }
+    const speech = new SpeechSynthesisUtterance(text);
+    speech.voice = local;
+    speech.lang = local.lang;
+    speech.onstart = () => {
+      if (id !== run) return;
+      info.textContent = 'Reading the sentence…';
+    };
+    speech.onend = () => {
+      if (id !== run) return;
+      utterance = null;
+      finish();
+    };
+    speech.onerror = () => finish(audioError);
+    timeout = setTimeout(() => finish(audioError),24000);
+    utterance = speech;
+    info.textContent = 'Getting the voice ready…';
+    synth.speak(speech);
+  } catch { finish(audioError); }
+});
+synth?.getVoices();
+document.addEventListener('keydown', event => { if (event.key === 'Escape') stop(); });
+window.addEventListener('pagehide', () => { own.value = own.defaultValue; stop(); });
+
+window.addEventListener('resize', fit);
+fit();
+</script>
+</body></html>
